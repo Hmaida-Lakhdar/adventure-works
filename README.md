@@ -1,8 +1,8 @@
 # AdventureWorks – Power BI Sales Dashboard
-An interactive Power BI report built on Microsoft's AdventureWorks sample dataset, a fictional bicycle manufacturer. The project turns raw CSV data into a multi-page dashboard covering sales performance, products, and customers.
 
-## How to Use
-Download the `.pbix` file and open it with Power BI Desktop.
+An interactive Power BI report built on Microsoft's AdventureWorks sample
+dataset, a fictional bicycle manufacturer. The project turns raw CSV data
+into a multi-page dashboard covering sales performance, products, and customers.
 
 ## Report Pages
 - **Executive Summary**: high-level KPIs and trends for quick decision-making
@@ -15,4 +15,8 @@ Download the `.pbix` file and open it with Power BI Desktop.
 - Dashboard screenshots and logo
 
 ## Skills Demonstrated
-Data modeling (star schema), DAX measures, data cleaning in Power Query, and dashboard design.
+Data modeling (star schema), DAX measures, data cleaning in Power Query,
+and dashboard design.
+
+## How to Use
+Download the `.pbix` file and open it with Power BI Desktop.
